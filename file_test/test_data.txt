@@ -1,0 +1,2 @@
+Hello, Linux System Programming!
+This is file I/O practice.
